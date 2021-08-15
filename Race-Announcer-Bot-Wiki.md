@@ -1,5 +1,3 @@
-# Race Announcer Bot Wiki
-
 This page is intended as a reference for Bot Users. If you're looking for information on how to modify and/or extend the bots capabilities check out the [repository itself](https://github.com/BitPatty/RaceAnnouncerBot).
 
 ## Usage (Discord)
