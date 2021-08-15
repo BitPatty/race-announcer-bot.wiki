@@ -4,7 +4,7 @@ This page is intended as a reference for Bot Users. If you're looking for inform
 
 ### Inviting the bot
 
-To invite the bot, visit XXX (Link will be added once V3 goes into production). Keep all the permissions checked - the bot will refuse to post any messages if you remove one of the requested permissions.
+To invite the bot, open the following link: https://discord.com/oauth2/authorize?client_id=875658570522320936&permissions=67193920&scope=bot. Keep all the permissions checked - the bot will refuse to post any messages if you remove one of the requested permissions.
 
 ### Commands
 
