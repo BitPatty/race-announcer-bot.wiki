@@ -14,7 +14,7 @@ https://discord.com/oauth2/authorize?client_id=875658570522320936&permissions=67
 
 ### Bot interactions
 
-Only users with the `Administrator` role can interact with the bot. Commands are identified by bot mentions, such as `@Race Announcer Bot help` which posts a quick reference of the most important commands:
+Only users with the `Administrator` permission can interact with the bot. Commands are identified by bot mentions, such as `@Race Announcer Bot help` which posts a quick reference of the most important commands:
 
 ![Discord Help Command Preview](https://share.zint.ch/images/race-announcer-bot/rab_help.png)
 
