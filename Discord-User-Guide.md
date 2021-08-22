@@ -1,3 +1,5 @@
+# Discord User Guide
+
 This page is a usage reference for bot users. If you're looking for information on how to modify and/or extend the bots capabilities head over to the [repository](https://github.com/BitPatty/RaceAnnouncerBot).
 
 ## Usage
