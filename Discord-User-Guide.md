@@ -1,6 +1,6 @@
 This page is a usage reference for Bot Users. If you're looking for information on how to modify and/or extend the bots capabilities head over to the [repository itself](https://github.com/BitPatty/RaceAnnouncerBot).
 
-## Usage (Discord)
+## Usage
 
 ### Inviting the bot
 
