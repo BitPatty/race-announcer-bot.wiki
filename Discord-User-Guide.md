@@ -62,5 +62,11 @@ guilds will not be impacted negatively.
 
 ## Questions & Issues
 
+The following bots are considered official instances:
+- Race Announcer Bot#4507 (User ID: 875658570522320936)
+- Race Announcer Bot PPRD#9035 (User ID: 446990157543899136)
+
+If your bot has a different User ID it is not managed by us and you should contact the respective bot owner.
+
 If you have questions, want to report problems or request new features either open a new issue in the [RaceAnnouncerBot Repository](https://github.com/BitPatty/RaceAnnouncerBot/issues/new) or message `psy#1363` on Discord.
 
