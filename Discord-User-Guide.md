@@ -60,5 +60,5 @@ guilds will not be impacted negatively.
 
 ## Questions & Issues
 
-If you have questions, want to report problems or request new features either open a new issue in the [RaceAnnouncerBot Repository](https://github.com/BitPatty/RaceAnnouncerBot/issues) or message `psy#1363` on Discord.
+If you have questions, want to report problems or request new features either open a new issue in the [RaceAnnouncerBot Repository](https://github.com/BitPatty/RaceAnnouncerBot/issues/new) or message `psy#1363` on Discord.
 
