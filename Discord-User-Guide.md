@@ -1,5 +1,7 @@
 This page is a usage reference for bot users. If you're looking for information on how to modify and/or extend the bots capabilities head over to the [repository](https://github.com/BitPatty/RaceAnnouncerBot).
 
+> If you're migrating from the old Race Announcer Bot, make sure to kick the old bot after you're done.
+
 ## Usage
 
 ### Inviting the bot
