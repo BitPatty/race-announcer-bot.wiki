@@ -68,5 +68,5 @@ The following bots are considered official instances:
 
 If your bot has a different User ID it is not managed by us and you should contact the respective bot owner.
 
-If you have questions, want to report problems or request new features either open a new issue in the [RaceAnnouncerBot Repository](https://github.com/BitPatty/RaceAnnouncerBot/issues/new) or message `psy#1363` on Discord.
+If you have questions, want to report problems or request new features either open a new issue in the [RaceAnnouncerBot Repository](https://github.com/BitPatty/RaceAnnouncerBot/issues/new/choose) or message `psy#1363` on Discord.
 
