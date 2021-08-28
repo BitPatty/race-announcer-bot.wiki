@@ -8,32 +8,28 @@ This page is a usage reference for bot users. If you're looking for information 
 
 You can invite the bot to servers you manage through the following link: 
 
-https://discord.com/oauth2/authorize?client_id=875658570522320936&permissions=67193920&scope=bot
+https://discord.com/api/oauth2/authorize?client_id=875658570522320936&permissions=67128320&scope=bot%20applications.commands
 
 > Note: Keep all the permissions checked - the bot will refuse to work if you remove any of the requested permissions.
 
 ### Bot interactions
 
-Only users with the `Administrator` permission can interact with the bot. Commands are identified by bot mentions, such as `@Race Announcer Bot help` which posts a quick reference of the most important commands:
-
-![Discord Help Command Preview](https://share.zint.ch/images/race-announcer-bot/rab_help.png)
+Only users with the `Administrator` permission can interact with the bot. Enter `/` in discord to get a list of available commands.
 
 #### Registering/Removing a tracker
 
-To track games in your Discord, mention the bot and tell it which game/platform it should track and in which channel to post the announcements. For that you will have to enter the slug of the game. If you don't know where you can find the slug, check out the reference in the [Identifying a games slug section](#identifying-a-games-slug).
+To track games in your Discord, mention the bot and tell it which game/platform it should track and in which channel to post the announcements. For that you will have to enter the slug of the game. If you don't know where you can find the slug, check out the reference in the [Identifying a games slug section](#identifying-a-games-slug):
 
-![Discord Track/Untrack Command](https://share.zint.ch/images/race-announcer-bot/rab_track_untrack.png)
+`/track <provider> <slug> <channel>`, or `/untrack <provider> <slug>`
 
 > You can't track the same game of the same platform in multiple channels simultaneously. If you have an existing tracker for Game A of racetime in Channel A and register a tracker for Game A of racetime in Channel B it will simply replace the previously registered tracker.
 
 #### Listing registered trackers
-You can use the list command to list all active trackers in your Guild:
+You can use the `/list` command to list all active trackers in your Guild.
 
-![Discord List Command](https://share.zint.ch/images/race-announcer-bot/rab_list.png)
+### Replies
 
-### Reactions
-
-The bot will react to some your commands with an emote depending on whether it managed to process your input. You will receive a checkmark if everything is ok, a red X if your command can not be processed and a red question mark if it doesn't understand your command.
+The bot will replyto some your commands with an emote or a message depending on whether it managed to process your input. You will receive a checkmark if everything is ok, a red X if your command can not be processed and a red question mark if it doesn't understand your command.
 
 ***
 
