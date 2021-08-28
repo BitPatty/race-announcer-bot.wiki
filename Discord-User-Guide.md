@@ -29,7 +29,7 @@ You can use the `/list` command to list all active trackers in your Guild.
 
 ### Replies
 
-The bot will replyto some your commands with an emote or a message depending on whether it managed to process your input. You will receive a checkmark if everything is ok, a red X if your command can not be processed and a red question mark if it doesn't understand your command.
+The bot will reply to some your commands with an emote or a message depending on whether it managed to process your input. You will receive a checkmark if everything is ok, a red X if your command can not be processed and a red question mark if it doesn't understand your command.
 
 ***
 
