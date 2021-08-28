@@ -16,6 +16,9 @@ https://discord.com/api/oauth2/authorize?client_id=875658570522320936&permission
 
 Only users with the `Administrator` permission can interact with the bot. Enter `/` in discord to get a list of available commands.
 
+![Bot Interaction List](https://share.zint.ch/images/race-announcer-bot/rab_commands.png)
+
+
 #### Registering/Removing a tracker
 
 To track games in your Discord, mention the bot and tell it which game/platform it should track and in which channel to post the announcements. For that you will have to enter the slug of the game. If you don't know where you can find the slug, check out the reference in the [Identifying a games slug section](#identifying-a-games-slug):
