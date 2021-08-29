@@ -27,6 +27,8 @@ To track games in your Discord, mention the bot and tell it which game/platform 
 
 > You can't track the same game of the same platform in multiple channels simultaneously. If you have an existing tracker for Game A of racetime in Channel A and register a tracker for Game A of racetime in Channel B it will simply replace the previously registered tracker.
 
+> You can only track games/categories that have been approved by racetime/SRL. If your game/category just got approved you might have to wait around an hour for it to be synced by the bot before you can register a tracker.
+
 #### Listing registered trackers
 You can use the `/list` command to list all active trackers in your Guild.
 
