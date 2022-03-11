@@ -2,8 +2,6 @@ This page is a usage reference for bot users. If you're looking for information 
 
 > If you're migrating from the old Race Announcer Bot, make sure to kick the old bot after you're done. If you encounter problems during the migration message `psy#1363` on Discord.
 
-> Note: The SRL integration doesn't work properly for now. It doesn't update when the last entrant finishes due to a change in SRLs API.
-
 ## Usage
 
 ### Inviting the bot
